@@ -1,0 +1,3 @@
+npx prisma studio // display Database speed
+cd /Users/hoang/phenikaa-university-management && npx prisma studio --port 5556
+node scripts/seed-courses.js//
